@@ -1,0 +1,15 @@
+target/
+uploads/
+.env
+.env.*
+!.env.example
+*.log
+*.class
+Q*.java
+Q*.class
+gen_excel.py
+seed.sql
+backend-run.log
+.idea/
+.vscode/
+*.iml
